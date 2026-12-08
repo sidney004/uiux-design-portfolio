@@ -1,0 +1,21 @@
+{
+  "name": "uiux-design-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UI/UX design portfolio of Sidney Mwele Katua: five self-initiated product concepts with case studies, a shared design system and working React prototypes.",
+  "author": "Sidney Mwele Katua",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "test": "python3 tests/e2e.py"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
