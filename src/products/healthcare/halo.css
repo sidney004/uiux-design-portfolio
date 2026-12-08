@@ -1,0 +1,244 @@
+/* Halo Health: calm, reassuring, highly legible. Poppins + Open Sans, 17-px body, soft teal. */
+.halo { background: var(--c-bg); min-height: calc(100vh - var(--proto-bar)); font-size: 1.0625rem; line-height: 1.6; }
+.halo-wrap { width: min(1180px, 100% - 48px); margin: 0 auto; }
+.halo-skip { position: absolute; left: -999px; top: 48px; z-index: 90; background: var(--c-primary); color: #fff; padding: 8px 14px; border-radius: 10px; }
+.halo-skip:focus { left: 16px; }
+.halo-muted { color: var(--c-text-2); }
+.halo-small { font-size: 0.9375rem; display: flex; gap: 6px; align-items: flex-start; }
+.halo-small .icon { margin-top: 3px; flex: none; }
+.halo-row-between { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); }
+.halo-wrapflex { flex-wrap: wrap; align-items: flex-end; }
+.halo-eyebrow { font-size: var(--t-sm); font-weight: 600; color: var(--c-primary); letter-spacing: 0.02em; }
+.halo-link { border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: var(--c-primary); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.halo-link:hover { color: var(--c-primary-hover); text-decoration-thickness: 2px; }
+.halo-actions { display: flex; gap: var(--s-3); flex-wrap: wrap; }
+.halo-h1 { font-size: var(--t-3xl); }
+.halo-h3 { font-size: var(--t-md); margin: var(--s-5) 0 var(--s-2); }
+.halo .btn { border-radius: 999px; }
+.halo .control { border-radius: 12px; min-height: 52px; }
+
+/* header */
+.halo-top { background: var(--c-surface); border-bottom: 1px solid var(--c-border); position: sticky; top: var(--proto-bar); z-index: var(--z-sticky); }
+.halo-top__row { display: flex; align-items: center; gap: var(--s-8); height: 76px; }
+.halo-logo { display: flex; align-items: center; gap: 10px; border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 1.35rem; color: var(--c-text); }
+.halo-logo span:last-child { font-weight: 400; color: var(--c-primary); margin-left: -6px; }
+.halo-logo__mark { width: 30px; height: 30px; border-radius: 50%; border: 5px solid var(--c-primary); box-shadow: inset 0 0 0 4px var(--c-primary-soft); }
+.halo-nav { display: flex; gap: 4px; }
+.halo-nav button { position: relative; display: flex; align-items: center; gap: 8px; border: 0; background: none; padding: 10px 16px; border-radius: 999px; font: inherit; font-size: 1rem; font-weight: 600; color: var(--c-text-2); cursor: pointer; min-height: 44px; }
+.halo-nav button:hover { background: var(--c-surface-2); color: var(--c-text); }
+.halo-nav button[aria-current="page"] { background: var(--c-primary-soft); color: var(--c-primary-press); }
+.halo-count { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: var(--c-accent); color: #fff; font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+.halo-me { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.halo-me span { display: grid; line-height: 1.3; }
+.halo-me strong { font-size: 0.95rem; }
+.halo-me small { color: var(--c-text-3); font-size: 0.8rem; }
+.halo-me .avatar { color: #fff; }
+.halo-tabbar { display: none; }
+
+/* page */
+.halo-main { outline: 0; }
+.halo-page { padding: var(--s-10) 0 var(--s-20); display: grid; gap: var(--s-6); }
+.halo-narrow { width: min(760px, 100% - 48px); }
+.halo-card { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-lg); padding: var(--s-6); box-shadow: 0 2px 10px rgba(18, 48, 47, 0.04); display: grid; gap: var(--s-4); align-content: start; }
+.halo-card__title { display: flex; align-items: center; gap: 10px; font-size: var(--t-lg); }
+.halo-card__title .icon { color: var(--c-primary); }
+.halo-hello { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--s-6); flex-wrap: wrap; }
+.halo-hello h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); margin: 4px 0; }
+.halo-dash { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-areas: "next meds" "next res" "quick res"; gap: var(--s-6); align-items: start; }
+.halo-dash > :nth-child(2) { grid-area: meds; }
+.halo-results { grid-area: res; }
+.halo-next { grid-area: next; background: linear-gradient(160deg, #ffffff 40%, #eaf5f3); }
+.halo-next__doc { display: flex; align-items: center; gap: var(--s-4); }
+.halo-next__doc .halo-link { font-family: var(--font-heading); font-size: var(--t-xl); text-decoration: none; color: var(--c-text); }
+.halo-next__doc .halo-link:hover { text-decoration: underline; }
+.halo-next__facts { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-3); }
+.halo-next__facts > div { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 14px; padding: var(--s-3) var(--s-4); }
+.halo-next__facts dt { display: flex; align-items: center; gap: 6px; font-size: var(--t-sm); color: var(--c-text-3); font-weight: 600; }
+.halo-next__facts dt .icon { color: var(--c-primary); }
+.halo-next__facts dd { margin: 4px 0 0; font-weight: 600; }
+.halo-reason { padding: var(--s-3) var(--s-4); background: var(--c-surface-2); border-radius: 12px; }
+.halo-docav { display: grid; place-items: center; border-radius: 50%; color: #fff; font-family: var(--font-heading); font-weight: 600; flex: none; box-shadow: 0 0 0 4px var(--c-surface), 0 0 0 5px var(--c-border); }
+.halo-meds { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-2); }
+.halo-meds label { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3); border-radius: 14px; border: 1px solid var(--c-border); cursor: pointer; position: relative; transition: background var(--dur); }
+.halo-meds label:hover { background: var(--c-surface-2); }
+.halo-meds input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.halo-meds__box { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--c-border-strong); display: grid; place-items: center; color: transparent; flex: none; transition: all var(--dur); }
+.halo-meds input:checked + .halo-meds__box { background: var(--c-success); border-color: var(--c-success); color: #fff; }
+.halo-meds input:focus-visible + .halo-meds__box { outline: 3px solid var(--c-focus); outline-offset: 2px; }
+.halo-meds label > span:last-child { display: grid; line-height: 1.35; }
+.halo-meds small { color: var(--c-text-2); font-size: 0.9rem; }
+.halo-meds li[data-done="true"] strong { text-decoration: line-through; text-decoration-color: var(--c-text-3); color: var(--c-text-2); }
+.halo-mini { list-style: none; padding: 0; margin: 0; }
+.halo-mini li { display: grid; grid-template-columns: 1fr auto auto; gap: var(--s-3); align-items: center; padding: var(--s-3) 0; border-top: 1px solid var(--c-border); }
+.halo-mini li > div { display: grid; line-height: 1.35; }
+.halo-mini small { color: var(--c-text-3); font-size: 0.875rem; }
+.halo-mini__val { font-weight: 600; }
+.halo-status { display: inline-flex; align-items: center; gap: 5px; font-size: 0.8125rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.halo-status--success { background: var(--c-success-soft); color: var(--c-success); }
+.halo-status--warning { background: var(--c-warning-soft); color: var(--c-warning); }
+.halo-quick { grid-area: quick; grid-template-columns: repeat(2, 1fr); padding: var(--s-3); gap: var(--s-2); }
+.halo-quick button { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3); border: 0; background: none; border-radius: 14px; cursor: pointer; font: inherit; font-weight: 600; color: var(--c-text); text-align: left; min-height: 64px; }
+.halo-quick button:hover { background: var(--c-surface-2); }
+.halo-quick button > span { width: 44px; height: 44px; border-radius: 50%; background: var(--c-primary-soft); color: var(--c-primary); display: grid; place-items: center; flex: none; }
+.halo-quick button > .icon:last-child { margin-left: auto; color: var(--c-text-3); }
+
+/* booking */
+.halo-steps { list-style: none; display: flex; padding: 0; margin: 0; gap: var(--s-2); counter-reset: s; flex-wrap: wrap; }
+.halo-steps li { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.95rem; color: var(--c-text-3); padding-right: var(--s-6); position: relative; }
+.halo-steps li:not(:last-child)::after { content: ""; width: 32px; height: 2px; background: var(--c-border-strong); margin-left: 10px; border-radius: 1px; }
+.halo-steps li span { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; border: 2px solid currentColor; font-size: 0.85rem; }
+.halo-steps li[data-state="current"] { color: var(--c-text); }
+.halo-steps li[data-state="current"] span { background: var(--c-primary); color: #fff; border-color: var(--c-primary); }
+.halo-steps li[data-state="done"] { color: var(--c-primary); }
+.halo-steps li[data-state="done"] span { background: var(--c-primary-soft); border-color: var(--c-primary); }
+.halo-steps li[data-state="done"]::after { background: var(--c-primary); }
+.halo-book { display: grid; grid-template-columns: 1fr 340px; gap: var(--s-6); align-items: start; }
+.halo-book__main { display: grid; gap: var(--s-6); }
+.halo-book__nav { display: flex; justify-content: space-between; gap: var(--s-3); padding-top: var(--s-4); border-top: 1px solid var(--c-border); }
+.halo-choice { border: 0; padding: 0; margin: 0; display: grid; gap: var(--s-4); }
+.halo-choice legend, .halo-legend { font-family: var(--font-heading); font-size: var(--t-xl); font-weight: 600; padding: 0; margin-bottom: var(--s-4); }
+.halo-choice > .halo-legend { margin-bottom: 0; }
+.halo-specs { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-3); }
+.halo-spec, .halo-docpick { position: relative; display: grid; gap: 4px; padding: var(--s-5); background: var(--c-surface); border: 2px solid var(--c-border); border-radius: var(--r-lg); cursor: pointer; transition: border-color var(--dur), box-shadow var(--dur); }
+.halo-spec:hover, .halo-docpick:hover { border-color: var(--c-border-strong); }
+.halo-spec[data-checked="true"], .halo-docpick[data-checked="true"] { border-color: var(--c-primary); box-shadow: 0 0 0 4px var(--c-primary-soft); }
+.halo-spec input, .halo-docpick input { position: absolute; opacity: 0; }
+.halo-spec:has(input:focus-visible), .halo-docpick:has(input:focus-visible) { outline: 3px solid var(--c-focus); outline-offset: 3px; }
+.halo-spec__icon { width: 48px; height: 48px; border-radius: 14px; background: var(--c-primary-soft); color: var(--c-primary); display: grid; place-items: center; margin-bottom: var(--s-2); }
+.halo-spec small, .halo-docpick small { color: var(--c-text-2); font-size: 0.9375rem; display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.halo-docs { display: grid; gap: var(--s-3); }
+.halo-docpick { grid-template-columns: auto 1fr auto; gap: var(--s-4); align-items: center; }
+.halo-docpick__info { display: grid; gap: 2px; }
+.halo-docpick__info strong { font-family: var(--font-heading); font-size: 1.1rem; }
+.halo-docpick__next { text-align: right; display: grid; }
+.halo-docpick__next strong { color: var(--c-primary); }
+.halo-stars { display: inline-flex; align-items: center; gap: 5px; font-size: 0.9375rem; }
+.halo-stars .icon { color: #b8860b; fill: #e0a800; }
+.halo-stars span { color: var(--c-text-2); }
+.halo-days { display: grid; grid-auto-flow: column; grid-auto-columns: 76px; gap: var(--s-2); overflow-x: auto; padding: 4px 4px 8px; scroll-snap-type: x mandatory; }
+.halo-days button { scroll-snap-align: start; display: grid; justify-items: center; gap: 0; padding: var(--s-3) 0; border: 2px solid var(--c-border); border-radius: 16px; background: var(--c-surface); cursor: pointer; font: inherit; color: var(--c-text); }
+.halo-days button:hover { border-color: var(--c-border-strong); }
+.halo-days button strong { font-family: var(--font-heading); font-size: 1.4rem; line-height: 1.2; }
+.halo-days button small { font-size: 0.8rem; color: var(--c-text-2); font-weight: 600; }
+.halo-days button[aria-checked="true"] { background: var(--c-primary); border-color: var(--c-primary); color: #fff; }
+.halo-days button[aria-checked="true"] small { color: #d6efec; }
+.halo-slots { border: 0; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+.halo-slots legend { font-weight: 600; margin-bottom: var(--s-3); padding: 0; }
+.halo-slots > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: var(--s-2); }
+.halo-slots label { position: relative; display: grid; place-items: center; min-height: 52px; border: 2px solid var(--c-border-strong); border-radius: 14px; background: var(--c-surface); font-weight: 600; cursor: pointer; transition: all var(--dur); }
+.halo-slots label:hover { border-color: var(--c-primary); }
+.halo-slots input { position: absolute; opacity: 0; }
+.halo-slots label:has(input:focus-visible) { outline: 3px solid var(--c-focus); outline-offset: 2px; }
+.halo-slots label[data-checked="true"] { background: var(--c-primary); color: #fff; border-color: var(--c-primary); }
+.halo-slots label[data-taken="true"] { cursor: not-allowed; background: var(--c-surface-2); border-color: transparent; color: var(--c-text-3); text-decoration: line-through; font-weight: 400; }
+.halo-key { display: inline-block; width: 18px; height: 14px; border-radius: 4px; background: var(--c-surface-2); margin-top: 4px; position: relative; }
+.halo-key--taken::after { content: ""; position: absolute; left: 3px; right: 3px; top: 6px; height: 1.5px; background: var(--c-text-3); }
+.halo-summary { position: sticky; top: calc(var(--proto-bar) + 96px); }
+.halo-summary dl { margin: 0; display: grid; gap: var(--s-3); }
+.halo-summary dt { font-size: var(--t-sm); color: var(--c-text-3); font-weight: 600; }
+.halo-summary dd { margin: 0; font-weight: 600; }
+.halo-done { justify-items: center; text-align: center; padding-top: var(--s-16); max-width: 620px; }
+.halo-done h1 { font-size: var(--t-4xl); }
+.halo-done__icon { width: 84px; height: 84px; border-radius: 50%; background: var(--c-success); color: #fff; display: grid; place-items: center; box-shadow: 0 0 0 10px var(--c-success-soft); animation: pop 500ms var(--ease-out); }
+.halo-done .alert { text-align: left; }
+
+/* doctor profile */
+.halo-back { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; font: inherit; font-weight: 600; color: var(--c-text-2); cursor: pointer; padding: 6px 0; justify-self: start; }
+.halo-back:hover { color: var(--c-text); }
+.halo-profile { display: grid; grid-template-columns: 1fr 360px; gap: var(--s-6); align-items: start; }
+.halo-profile__head { grid-column: 1 / -1; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--s-6); }
+.halo-profile__head h1 { font-size: var(--t-3xl); }
+.halo-tags { display: flex; gap: var(--s-2); flex-wrap: wrap; align-items: center; margin-top: var(--s-2); }
+.halo-tags .badge { display: inline-flex; align-items: center; gap: 4px; font-size: 0.8125rem; }
+.halo-chips { list-style: none; padding: 0; margin: 0; display: flex; gap: var(--s-2); flex-wrap: wrap; }
+.halo-chips li { padding: 6px 14px; border-radius: 999px; background: var(--c-primary-soft); color: var(--c-primary-press); font-weight: 600; font-size: 0.9rem; }
+.halo-list { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.halo-avail > div { display: grid; gap: var(--s-2); }
+.halo-avail__slots { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+.halo-avail__slots button { border: 2px solid var(--c-border-strong); background: var(--c-surface); border-radius: 12px; padding: 8px 12px; font: inherit; font-weight: 600; font-size: 0.95rem; cursor: pointer; color: var(--c-text); min-height: 44px; }
+.halo-avail__slots button:hover { border-color: var(--c-primary); color: var(--c-primary); }
+
+/* records */
+.halo-recordtools { display: flex; justify-content: space-between; gap: var(--s-4); align-items: flex-end; flex-wrap: wrap; }
+.halo-recordtools .field { width: 300px; }
+.halo-records { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+.halo-record { padding: 0; gap: 0; overflow: hidden; }
+.halo-record[data-status="high"], .halo-record[data-status="low"] { border-left: 5px solid var(--c-warning); }
+.halo-record__head { display: grid; grid-template-columns: auto 1fr auto auto auto; gap: var(--s-4); align-items: center; padding: var(--s-4) var(--s-5); width: 100%; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.halo-record__head:hover { background: #f9fcfc; }
+.halo-record__icon { width: 42px; height: 42px; border-radius: 12px; background: var(--c-surface-2); color: var(--c-primary); display: grid; place-items: center; }
+.halo-record__title { display: grid; line-height: 1.35; }
+.halo-record__title strong { font-family: var(--font-heading); font-weight: 600; }
+.halo-record__title small { color: var(--c-text-3); font-size: 0.875rem; }
+.halo-record__val { font-weight: 700; font-size: 1.1rem; }
+.halo-record__val small { font-weight: 400; color: var(--c-text-2); font-size: 0.85rem; }
+.halo-record__chev { color: var(--c-text-3); transition: transform var(--dur); }
+.halo-record__head[aria-expanded="true"] .halo-record__chev { transform: rotate(180deg); }
+.halo-record__body { padding: 0 var(--s-5) var(--s-5) calc(var(--s-5) + 42px + var(--s-4)); display: grid; gap: var(--s-4); }
+.halo-record__range { display: grid; gap: var(--s-2); max-width: 520px; }
+.halo-range { position: relative; height: 10px; border-radius: 5px; background: var(--c-surface-2); margin: 10px 0 4px; }
+.halo-range__ok { position: absolute; top: 0; bottom: 0; background: #b7dfd9; border-radius: 5px; }
+.halo-range__dot { position: absolute; top: 50%; width: 20px; height: 20px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--c-success); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
+.halo-range__dot[data-status="high"], .halo-range__dot[data-status="low"] { background: var(--c-warning); }
+.halo-plain { display: flex; gap: var(--s-3); background: var(--c-surface-2); border-radius: 14px; padding: var(--s-4); }
+.halo-plain .icon { color: var(--c-primary); flex: none; margin-top: 4px; }
+
+/* notifications */
+.halo-notes { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+.halo-note { grid-template-columns: auto 1fr; gap: var(--s-4); position: relative; padding: var(--s-5); }
+.halo-note[data-unread="true"] { border-color: #9fcfc8; background: #fbfefe; }
+.halo-note[data-unread="false"] { box-shadow: none; }
+.halo-note__icon { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--c-surface-2); color: var(--c-primary); }
+.halo-note__icon--result { background: #e6eefb; color: #1e5aa8; }
+.halo-note__icon--med { background: var(--c-warning-soft); color: var(--c-warning); }
+.halo-note__icon--appointment { background: var(--c-primary-soft); color: var(--c-primary); }
+.halo-note__body { display: grid; gap: var(--s-2); }
+.halo-note__body h2 { font-size: 1.05rem; font-family: var(--font-heading); }
+.halo-note[data-unread="false"] h2 { font-weight: 500; color: var(--c-text-2); }
+.halo-note__body small { white-space: nowrap; font-size: 0.85rem; }
+.halo-note__dot { position: absolute; top: 22px; left: 10px; width: 9px; height: 9px; border-radius: 50%; background: var(--c-accent); }
+
+/* responsive */
+@media (max-width: 1024px) {
+  .halo-book, .halo-profile { grid-template-columns: 1fr; }
+  .halo-summary { position: static; order: -1; }
+  .halo-me span { display: none; }
+}
+@media (max-width: 820px) {
+  .halo-nav { display: none; }
+  .halo-top__row { height: 64px; }
+  .halo-tabbar { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); background: var(--c-surface); border-top: 1px solid var(--c-border); padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -4px 16px rgba(18, 48, 47, 0.06); }
+  .halo-tabbar button { display: grid; justify-items: center; gap: 2px; border: 0; background: none; font: inherit; font-size: 0.78rem; font-weight: 600; color: var(--c-text-3); padding: 6px 0; min-height: 52px; cursor: pointer; }
+  .halo-tabbar button[aria-current="page"] { color: var(--c-primary); }
+  .halo-tabbar__icon { position: relative; width: 56px; height: 30px; border-radius: 15px; display: grid; place-items: center; }
+  .halo-tabbar button[aria-current="page"] .halo-tabbar__icon { background: var(--c-primary-soft); }
+  .halo-tabbar__icon i { position: absolute; top: -2px; right: 8px; min-width: 18px; height: 18px; border-radius: 9px; background: var(--c-accent); color: #fff; font-size: 11px; font-style: normal; font-weight: 700; display: grid; place-items: center; }
+  .halo-page { padding: var(--s-6) 0 calc(var(--s-24) + 20px); }
+  .halo-dash { grid-template-columns: 1fr; grid-template-areas: "next" "meds" "res" "quick"; }
+  .halo-profile__head { grid-template-columns: auto 1fr; }
+  .halo-profile__head .btn { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .halo-wrap, .halo-narrow { width: calc(100% - 32px); }
+  .halo-card { padding: var(--s-5); }
+  .halo-hello .btn { width: 100%; }
+  .halo-next__facts { grid-template-columns: 1fr; }
+  .halo-quick { grid-template-columns: 1fr; }
+  .halo-specs { grid-template-columns: 1fr; }
+  .halo-docpick { grid-template-columns: auto 1fr; }
+  .halo-docpick__next { grid-column: 2; text-align: left; display: flex; gap: 6px; align-items: baseline; }
+  .halo-steps li { padding-right: 0; font-size: 0; gap: 0; }
+  .halo-steps li[data-state="current"] { font-size: 0.95rem; gap: 8px; }
+  .halo-steps li:not(:last-child)::after { width: 18px; margin: 0 8px; }
+  .halo-record__head { grid-template-columns: auto 1fr auto; gap: var(--s-3); padding: var(--s-4); }
+  .halo-record__head .halo-status { grid-column: 2; justify-self: start; }
+  .halo-record__val { grid-column: 3; grid-row: 1; }
+  .halo-record__chev { display: none; }
+  .halo-record__body { padding: 0 var(--s-4) var(--s-4); }
+  .halo-recordtools .field { width: 100%; }
+  .halo-recordtools .tabs { width: 100%; overflow-x: auto; }
+  .halo-profile__head { gap: var(--s-4); }
+  .halo-profile__head h1 { font-size: var(--t-2xl); }
+  .halo-mini li { grid-template-columns: 1fr auto; }
+  .halo-mini li .halo-status { grid-column: 1 / -1; justify-self: start; }
+}
